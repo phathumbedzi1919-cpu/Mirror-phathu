@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    background:#111;
+    color:white;
+    height:100vh;
+    overflow:hidden;
+
+}
+
+
+
+/* HEADER */
+
+header{
+
+    height:60px;
+
+    background:#1b1b1b;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-bottom:1px solid #333;
+
+}
+
+
+header h1{
+
+    font-size:24px;
+
+}
+
+
+
+/* MAIN */
+
+.container{
+
+    display:flex;
+
+    height:calc(100vh - 60px);
+
+}
+
+
+
+/* CONTROLS */
+
+.controls{
+
+    width:300px;
+
+    background:#181818;
+
+    padding:20px;
+
+    border-right:1px solid #333;
+
+}
+
+
+.controls h2{
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+
+
+input[type="file"]{
+
+    width:100%;
+
+    padding:10px;
+
+    background:#222;
+
+    color:white;
+
+    border-radius:8px;
+
+}
+
+
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#3fa9f5;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:#2587d8;
+
+}
+
+
+
+/* PREVIEW */
+
+.preview{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#202020;
+
+    padding:20px;
+
+}
+
+
+
+/* IMAGE CANVAS */
+
+#canvas{
+
+    width:600px;
+
+    height:600px;
+
+    background:black;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 0 30px rgba(0,0,0,.5);
+
+}
+
+
+
+/* PHOTO */
+
+#photo{
+
+    max-width:100%;
+
+    max-height:100%;
+
+    object-fit:contain;
+
+    display:none;
+
+    transition:transform .5s ease;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+
+.container{
+
+    flex-direction:column;
+
+}
+
+
+.controls{
+
+    width:100%;
+
+    height:35%;
+
+}
+
+
+.preview{
+
+    height:65%;
+
+}
+
+
+#canvas{
+
+    width:90vw;
+
+    height:90vw;
+
+}
+
+
+}
