@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mirror Photo Studio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Mirror Photo Studio</h1>
+
+</header>
+
+
+
+<div class="container">
+
+
+<div class="controls">
+
+
+<h2>Upload Photo</h2>
+
+<input 
+type="file"
+id="imageInput"
+accept="image/*">
+
+
+<br><br>
+
+
+<button id="flipBtn">
+Mirror Photo
+</button>
+
+
+<br><br>
+
+
+<button id="saveBtn">
+Save Image
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="preview">
+
+
+<div id="canvas">
+
+
+<img 
+id="photo"
+alt="Preview">
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+  </html>
